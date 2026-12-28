@@ -1,0 +1,16 @@
+{
+  "name": "forkcue",
+  "version": "0.1.0",
+  "description": "Local, next-question-aware handoffs for long Codex conversations",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "bin": {"forkcue": "./bin/forkcue.mjs"},
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "test": "node --test",
+    "bench": "node bench/run.mjs",
+    "build": "node web/build.mjs",
+    "demo": "node bin/forkcue.mjs demo"
+  }
+}
