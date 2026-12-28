@@ -1,0 +1,10 @@
+{
+  "name": "forkcue-local",
+  "interface": {"displayName": "ForkCue"},
+  "plugins": [{
+    "name": "forkcue",
+    "source": {"source": "local", "path": "./plugins/forkcue"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Productivity"
+  }]
+}
